@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Mubarak",
+    "ticket": "Regular",
+    "price": 3000
+  },
+  {
+    "name": "John",
+    "ticket": "VIP",
+    "price": 10000
+  },
+  {
+    "name": "Sarah",
+    "ticket": "Student",
+    "price": 2000
+  }
+]
